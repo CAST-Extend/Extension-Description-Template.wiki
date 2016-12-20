@@ -2,7 +2,7 @@
 
 -------------------------------------------------------------------------------------------------
 Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.
-
+-------------------------------------------------------------------------------------------------
 # 1. Description
 
 The Extension should be used in the following situations:Please indicate here in which situations the Extension should be installed and used
