@@ -1,5 +1,4 @@
-# Header 1 
-1. Description
+# 1. Description
 
 The Extension should be used in the following situations:Please indicate here in which situations the Extension should be installed and used
 
