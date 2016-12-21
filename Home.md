@@ -12,10 +12,10 @@ Since UA / UI, the Extension is intended to extend the technology coverage of CA
 
 ## 1.1 Version
 
-The table below indicates the current version of the Extension and history of versions.
-Version:
-Date:
-Key Notes:
+The table below indicates the current version of the Extension and history of versions.  
+Version:  
+Date:  
+Key Notes:  
 
 ## 1.2 Use Cases
 The Extension is covering the following use cases: please indicate here the Use cases of the Extension. 
