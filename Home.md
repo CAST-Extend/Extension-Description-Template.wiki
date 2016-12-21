@@ -39,14 +39,14 @@ The following table gives the list of CAST AIP configurations where the Extensio
 * Has previously worked:  
 * In Version of Extension:
 
-## 2.2 Other technology compatibility
+## 2.2 Other Technology Compatibility
 
 The Extension has been implemented in the following context:  
 
 * Please indicate here the list of technical environment with versions of platforms, products, components, including versions, present in the environment where Extension has been implemented
 * Please also indicate here the list of technical environment where Extension should work
 
-## 2.3 Recent implementation
+## 2.3 Recent Implementation
 
 Please indicate here where the current version of the Extension has also been used, where and when: versions of CAST AIP, versions of technology, Use Case, quarter & year
 
@@ -62,7 +62,7 @@ The following table gives the complete list of technical prerequisites to be met
 * An installation of any compatible release of CAST AIP (see table above) 
 * Mention more, if any  
 
-## 3.2 Installation instructions
+## 3.2 Installation Instructions
 
 * Please indicate here the technical steps to install the Extension. 
 
@@ -70,7 +70,7 @@ The following table gives the complete list of technical prerequisites to be met
 
 Installation steps should be as precise a possible: documentation can include an anonymized example with screen capture on installation steps
 
-# 4. How to use
+# 4. How to Use
 
 ## 4.1 Features and Environment
 
@@ -83,7 +83,7 @@ Please include a section indicating:
 * the technical environment where the Extension should be used
 * if working in conjunction with 3rd party technology, the nature of the technology and what it does
 
-## 4.2 Analysis strategy
+## 4.2 Analysis Strategy
 
 Please indicate here all specific elements that the CAST AI Administrator needs to understand to use this Extension in the analysis configuration process
 
@@ -103,23 +103,23 @@ The following points indicate how to extract source code, give instructions for 
 ### Pre-processors for UAs/UIs
 
 In case of the presence of a pre-processor for the UA/UI, please provide details on how to use:
-•How to extract from the technical page
-•How to install
-•How to use
-•Specific recommendations
+* How to extract from the technical page
+* How to install
+* How to use
+* Specific recommendations
 
 ### Analyzing source code of specific technology
 
 * Please indicate how the metric tree and meta model have been created (using xls file or other method) and how to operate
 * Please indicate how to use the Extension in the Analysis process, in particular what are the technology on top, what needs to be done in Transaction Configuration
 
-## 4.4 Documentation history
+## 4.4 Documentation History
 
 The historical documentation of the Extension is placed in the technical package under location: please indicate here the location of the package where historical doc can be found.  
 
 This historical information might not be relevant to the current version, but is present in the package for reference. In particular, you will find historical elements on: please indicate here a summary of past documentation present in the package, even if not proven/tested in latest implementation + please indicate in particular if there are historical procedures for other databases even if not primary target (CSS, Oracle,SQL).  
 
-# 5. What results can be expected
+# 5. What Results Can be Expected
 
 Once the Extension has been used in the CAST AIP analysis/snapshot process, this sections describes the typical outputs, results that can be expected, depending on the extension type. It present, the typical outputs, objects and links in case of extension of technology coverage that can be displayed in CAST Enlighten, the list of Quality rules that can be added.
 
@@ -141,12 +141,12 @@ Please indicate below the specific links highlighted by the Extension in case of
 * Target 
 * Example
 
-## 5.4 Quality rules
+## 5.4 Quality Rules
 
 Please list below all the quality rules that are made available by the Extension in case of extension of technology coverage.  
 Please refer to an attached document, if any.
 
-# 6. Known limitations
+# 6. Known Limitations
 
 ## 6.1 Limitations
 
@@ -155,11 +155,11 @@ Please list below all the limitations of the Extension. The information should b
 * The limitation impacts the implementations where framework is used for abc functionality
 * if no limitations are listed, it means that limitations are not documented
 
-## 6.2 Possible evolutions
+## 6.2 Possible Evolution
 
 Please list below the next features expected in the next version of the Extension.
 
-# 7. Components present in the package
+# 7. Components Present in the Package
 
 The following list indicates all the elements/components of the technical package.  
 * Please indicate here (in a list) the list of components present in the technical package
