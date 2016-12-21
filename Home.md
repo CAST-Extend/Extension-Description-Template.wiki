@@ -8,6 +8,26 @@ The Extension should be used in the following situations:Please indicate here in
 
 The Extension is a (please indicate here the type of Extension UA, UI, Report Template, ...)
 
-Since UA / UI, the Extension is intended to extend the technology coverage of CAST AIP for the following technology: please indicate here a short description of the third party technology covered, what the third party technology is used for, what type of technical environment it represents
+Since UA / UI, the Extension is intended to extend the technology coverage of CAST AIP for the following technology: please indicate here a short description of the third party technology covered, what the third party technology is used for, what type of technical environment it represents.
+
+## 1.1 Version
+
+The table below indicates the current version of the Extension and history of versions.
+Version:
+Date:
+Key Notes:
+
+## 1.2 Use Cases
+The Extension is covering the following use cases: please indicate here the Use cases of the Extension. 
+In particular, in case of UA / UI, extension of technology coverage, please fill in the table below:
+Technology:
+Techno Type:
+KD:
+FP Count:
+Sizing:
+Quality:
+
+
+
 
 
