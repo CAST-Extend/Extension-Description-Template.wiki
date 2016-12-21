@@ -13,13 +13,16 @@ Since UA / UI, the Extension is intended to extend the technology coverage of CA
 ## 1.1 Version
 
 The table below indicates the current version of the Extension and history of versions.  
-Version:  
-Date:  
-Key Notes:  
+* Version:  
+* Date:  
+* Key Notes:  
 
 ## 1.2 Use Cases
 The Extension is covering the following use cases: please indicate here the Use cases of the Extension. 
 In particular, in case of UA / UI, extension of technology coverage, please fill in the table below:  
+
+***
+
 * Technology:  
 * Techno Type:  
 * KD:  
@@ -43,13 +46,24 @@ The Extension has been implemented in the following context:
 * Please indicate here the list of technical environment with versions of platforms, products, components, including versions, present in the environment where Extension has been implemented
 * Please also indicate here the list of technical environment where Extension should work
 
-2.3 Recent implementation
+## 2.3 Recent implementation
 
 Please indicate here where the current version of the Extension has also been used, where and when: versions of CAST AIP, versions of technology, Use Case, quarter & year
 
 Please indicate here, using past documentation of the Extension, where past versions of the Extension have also been used, where and when: version of Extension, versions of CAST AIP, versions of technology, Use Case, quarter & year
 
-If no data is available, please indicate here a sentence: WARNING – no recent usage of the Extension
+If no data is available, please indicate here a sentence: WARNING – no recent usage of the Extension.  
+
+
+# 3. Prerequisites & Installation
+
+## 3.1 Prerequisites
+
+The following table gives the complete list of technical prerequisites to be met before installing the Extension:  
+* An installation of any compatible release of CAST AIP (see table above) 
+  Mention more, if any 
+
+
 
 
 
